@@ -65,6 +65,9 @@
     "next": {
       "postcss": "^8.5.23"
     },
-    "ws@^8": "^8.23.0"
+    "ws@^8": "^8.23.0",
+    "@walletconnect/utils": {
+      "query-string": "^9.5.1"
+    }
   }
 }
